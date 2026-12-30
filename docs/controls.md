@@ -1,3 +1,0 @@
-# Controls
-
-Keyboard controls.
